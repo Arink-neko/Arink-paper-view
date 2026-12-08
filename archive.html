@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>归档与检索 · 文献日报</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">文献日报</a>
+      <nav class="nav">
+        <a href="index.html" class="">日报</a>
+        <a href="archive.html" class="active">归档</a>
+        <a href="weekly.html" class="">周报</a>
+        <button id="themeToggle" class="theme-btn" type="button">浅色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="paper-shell">
+    
+<header class="article-header">
+  <h1>历史归档与检索</h1>
+  <p class="overview-text">已收录1期日报、16条文献与工具。输入物种、基因、软件名、单位或关键词即可即时筛选。</p>
+  <input id="archiveSearchInput" class="search-box" type="search" placeholder="搜索历史文献：如 沙冬青 / AnAFP / ex situ / SMC++ / XP-CLR / WGCNA ...">
+  <div class="filter-bar">
+    <button class="filter-chip active" data-tier="ALL" type="button">全部</button>
+    <button class="filter-chip" data-tier="精读" type="button">精读</button>
+    <button class="filter-chip" data-tier="速览" type="button">速览</button>
+    <button class="filter-chip" data-tier="动态" type="button">动态</button>
+  </div>
+</header>
+
+<div id="archiveSearchResults" style="display:none"></div>
+
+<section id="archiveDaysList">
+  <div class="sec-title" style="margin-top:16px">
+    <span class="sec-tag sec-tag-lg">按日期回顾</span>
+  </div>
+  
+    
+    <a class="archive-day-card" href="days/2026-12-09.html">
+      <div class="entry-meta" style="margin-bottom:4px">
+        <span class="sec-tag">2026-12-09</span>
+        <span>精读1 · 速览5 · 动态10</span>
+      </div>
+      <div style="font-weight:600;font-size:16px;margin:4px 0">荒漠濒危植物与作物抗逆基因组学进展</div>
+      
+        <div style="font-size:13.5px;color:var(--text-muted)">精读：悬崖双重适应：毛叶太行花的演化压力敏感性与地上地下二元策略</div>
+      
+    </a>
+    
+  
+</section>
+
+  </main>
+
+  <div id="lightbox" class="lightbox" title="点击关闭">
+    <img id="lightboxImg" src="" alt="原文配图大图">
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
