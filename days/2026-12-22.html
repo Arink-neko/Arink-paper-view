@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>2026-12-22 · 文献日报</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">文献日报</a>
+      <nav class="nav">
+        <a href="../index.html" class="active">日报</a>
+        <a href="../archive.html" class="">归档</a>
+        <a href="../weekly.html" class="">周报</a>
+        <button id="themeToggle" class="theme-btn" type="button">浅色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="paper-shell">
+    
+
+
+  
+  
+
+
+<header class="article-header">
+  <h1>多倍化重复基因保留，北美驯鹿纯合片段功能富集，植物泛基因组聚类工具</h1>
+  <div class="wx-meta-row">
+    <span>2026-12-22</span>
+    
+      <a class="date-link" href="../days/2026-12-21.html">上一期</a>
+    
+    
+    
+    <select id="dateSelect" class="date-select" aria-label="选择历史日期">
+      
+        <option value="../days/2026-12-22.html" selected>2026-12-22</option>
+      
+        <option value="../days/2026-12-21.html" >2026-12-21</option>
+      
+        <option value="../days/2026-12-20.html" >2026-12-20</option>
+      
+        <option value="../days/2026-12-19.html" >2026-12-19</option>
+      
+        <option value="../days/2026-12-18.html" >2026-12-18</option>
+      
+        <option value="../days/2026-12-16.html" >2026-12-16</option>
+      
+        <option value="../days/2026-12-15.html" >2026-12-15</option>
+      
+        <option value="../days/2026-12-14.html" >2026-12-14</option>
+      
+        <option value="../days/2026-12-13.html" >2026-12-13</option>
+      
+        <option value="../days/2026-12-12.html" >2026-12-12</option>
+      
+        <option value="../days/2026-12-11.html" >2026-12-11</option>
+      
+        <option value="../days/2026-12-10.html" >2026-12-10</option>
+      
+        <option value="../days/2026-12-09.html" >2026-12-09</option>
+      
+    </select>
+    
+  </div>
+
+  
+  <figure class="cover-wrap">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/2b5d46888b_1.jpg" alt="重复基因保留在独立全基因组复制事件间具有部分可重复性" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+    <figcaption class="cover-cap">重复基因保留在独立全基因组复制事件间具有部分可重复性</figcaption>
+  </figure>
+  
+
+  <p class="overview-text">今日重点关注被子植物等类群独立全基因组复制后的重复基因保留规律，以及驯鹿（<em>Rangifer tarandus</em>）群体纯合片段（ROH）中的功能区域富集特征。同步整理了适用于植物泛转录组与比较基因组解析的开源工具套件，涵盖同源基因聚类、蛋白质邻域分析、全基因组比对断点检测及物种与基因组进化模拟。</p>
+</header>
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">精读</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">bioRxiv</span>
+    <span>2026-12-16</span>
+    <span>DOI:10.64898/2026.08.29.748011</span>
+  </div>
+
+  <h2 class="entry-title-zh">重复基因保留在独立全基因组复制事件间具有部分可重复性</h2>
+  <div class="entry-title-en">Duplicate gene retention is partly repeatable across independent whole-genome duplications</div>
+
+  <div class="author-line">
+    <strong>Sinha, K. 等</strong> · 维斯瓦-巴拉蒂大学希克沙巴瓦纳学院动物学系（Department of Zoology, Siksha Bhavana, Visva-Bharati）；毛拉纳阿扎德学院动物学系（Department of Zoology, Maulana Azad College）
+  </div>
+
+  <div class="lead-line">跨6次独立全基因组复制追踪祖先基因，被子植物重复基因保留具1.67-1.73倍可重复性。</div>
+
+  
+  <div class="tag-row">
+    <span class="tag">全基因组复制</span><span class="tag">重复基因保留</span><span class="tag">分化丢失</span><span class="tag">比较基因组学</span>
+  </div>
+  
+
+  <div class="subhead">科学问题</div>
+  <p class="prose">全基因组复制（WGD）在真核生物演化历史中反复发生，现存被子植物、酿酒酵母及硬骨鱼类均源自多次古多倍化事件。多倍化产生的同源重复基因在数百万年的分化丢失过程中大多退回单拷贝状态，仅少数基因对得以保留，涵盖转录因子、信号蛋白、核糖体蛋白及蛋白质复合物亚基等功能类别。既往研究在基因家族尺度验证了剂量平衡假说，同时观察到草履虫属连续3次WGD后高表达与祖先序列特征与保留率相关。此前研究尚未在单个祖先基因尺度量化独立WGD事件间的命运重复度，亦未明确已知基因属性在其中所占的解释比例，更缺乏面向未知独立WGD事件的事前预测检验。本研究跨越长达15亿年的演化尺度，验证同一祖先基因在不同谱系独立WGD事件中的保留命运是否具可重复性。</p>
+
+  <div class="subhead">样本与数据</div>
+  <p class="prose">研究整合了6次在30-280Mya间独立发生的真核生物WGD事件及其公开的多基因组祖先重建数据集。参考集涵盖3次被子植物WGD事件：十字花科At-α事件（6个后代基因组）、禾本科ρ事件（5个）及蝶形花亚科豆科事件（4个），所选后代基因组均无更晚近的谱系特异性WGD（剔除了芸薹属、玉米及大豆基因组）。预测目标集包含苹果亚族苹果-梨WGD（5个基因组）、酵母菌WGD（11个）及硬骨鱼类TGD（8个）。另从3个基因组重建的柄眼目陆生蜗牛WGD仅作探索性动物对照。研究直接复用POInT重建矩阵记录的每个祖先位点在各后代基因组中的双拷贝保留状态，未开展新的湿实验测序，6次事件共涵盖39个后代基因组，含蜗牛对照共42个基因组。</p>
+
+  <div class="subhead">分析方法与软件</div>
+  <p class="prose">分析流程基于POInT工具的祖先位点双轨重建结果，定义每个位点的保留占据率（保留双拷贝的后代基因组占比）与二元保留状态：At-α、禾本科ρ、豆科、酵母及TGD事件以至少1个后代保留双拷贝为标准（占比27%-42%）；年轻的苹果-梨事件以5个近缘基因组全部保留双拷贝为标准（占比27%）。通过OMA数据库的层级直系同源群（HOGs）实现跨事件祖先基因映射，植物间比较采用被子植物主支（Mesangiospermae）祖先层级，跨界比较采用真核生物祖先层级；主分析限定位点至少匹配2个后代物种OMA蛋白、所有匹配指向同一HOG且事件内一对一映射。统计上以全局秩相关系数T及置换检验评估关联强度，利用风险比（RR）、比值比（OR）及单侧Fisher精确检验比较二元保留率，采用潜在阈值模型估算共享保留倾向方差比例，并通过多对一映射纳入、4个后代稀疏抽样、基因模型完整性评分及交叉拟合校正拟南芥（<em>Arabidopsis thaliana</em>）幼苗表达量排除技术偏倚。</p>
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/2b5d46888b_2.jpg" alt="重复基因保留在独立全基因组复制事件间具有部分可重复性 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <div class="subhead">主要结果</div>
+  <p class="prose">基于严格一对一规则共映射8631个被子植物主支HOGs，参考集两两共享636-1445个基因，三者共同共享337个基因；跨界比较每对仅共享107-506个基因。参考被子植物WGD的两两比较均呈正向关联：At-α保留基因在豆科WGD中的保留率达50%，退回单拷贝基因仅保留29%（RR=1.73，95%CI 1.52-1.98；OR=2.45，1.97-3.07；P=9.5×10⁻¹⁶；n=1445）；At-α与禾本科ρ间分别为43%与26%（RR=1.67，1.40-2.01；OR=2.17，1.66-2.88；n=999）；禾本科ρ与豆科间分别为49%与28%（RR=1.73，1.41-2.14；OR=2.42，1.72-3.46；n=636）。关联呈梯度递增特征：337个共同基因中，3次事件均保留的基因达28个，高于独立预期值16.2个（1.72倍，P=0.0008）；均退回单拷贝的达111个，高于预期值86.7个（P=1.0×10⁻⁴）。在秩尺度上，3组保留百分位的Pearson相关系数为0.188、0.233与0.193，全局加权均值T=0.210（95%CI 0.172-0.248；置换P=1/100001）。敏感性测试证实结果稳健：纳入多对一HOGs后T升至0.217-0.226，稀疏抽样至4个后代后OR为2.18-2.45；校正基因模型缺陷率（≤8%，|ρ|≤0.13）及拟南芥幼苗表达量后T为0.195（仅降7%），完整模型子集T达0.202（n=2431）。潜在阈值模型将约29%的保留倾向变异归因于跨事件共享成分，独立测量的基因属性仅解释8%-12%的关联。事前锁定的评分成功预测苹果-梨与酵母WGD，未在硬骨鱼类TGD达成标准。</p>
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/2b5d46888b_3.jpg" alt="重复基因保留在独立全基因组复制事件间具有部分可重复性 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <div class="subhead">研究局限</div>
+  <p class="prose">本研究基于严格一对一HOG映射筛选出的祖先基因集合，该群体相较全基因组平均水平更为古老且演化保守，所得重复性估计难以直接外推至年轻或谱系特异性扩张的基因家族。跨界比较可用共享基因仅107-506个，降低了统计检验效能；年轻的苹果-梨WGD因97%的位点在至少1个基因组保留双拷贝，需采用全基因组均保留的严苛二元标准，限制了跨事件风险比的直接对比。此外，29%的共享方差比例属于潜在阈值模型的统计估算值，事件级成分中仍混杂共同演化历史；已知基因属性对保留关联的解释比例仅8%-12%，驱动其余大部分基因级重复性的具体分子机制尚待解析。本文为预印本阶段成果，尚未经过正式同行评议，且缺乏特定植物类群的实验验证。</p>
+  
+
+  <div class="subhead">研究参考</div>
+  <p class="prose">本研究构建的POInT与OMA层级直系同源群跨事件映射框架，可直接迁移至新疆沙冬青（<em>Ammopiptanthus nanus</em>）等荒漠豆科灌木的比较基因组与泛转录组分析中。在解析豆科古多倍化保留基因与抗冻蛋白、ICE-CBF-COR通路成员的演化起源时，可先利用HOG划分区分古老保守的一对一祖先位点与谱系特有重复基因，再参照本文方法计算保留占据率秩相关与基因模型完整性评分，避免注释缺陷导致的假性基因丢失。面向群体级泛转录组中的适应性基因拷贝数变异与基因表达分化评估，可引入稀疏抽样（统一抽取等量个体或物种）与交叉拟合协变量校正策略，将表达量本底水平与祖先保留倾向剥离，准确评估荒漠极端低温环境下重复基因的功能分化及迁地与就地保护群体中的剂量维持特征。</p>
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://www.biorxiv.org/content/10.64898/2026.08.29.748011v5" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Sinha K, Ghosh N. Duplicate gene retention is partly repeatable across independent whole-genome duplications[J/OL]. bioRxiv, 2026-12-16. https://doi.org/10.64898/2026.08.29.748011.">引用</button>
+    
+    
+  </div>
+</article>
+
+
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">速览</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">bioRxiv (genomics)</span>
+    <span>2026-12-16</span>
+    <span>DOI:10.64898/2026.12.14.773983</span>
+  </div>
+
+  <h2 class="entry-title-zh">纯合片段中功能基因组区域的过度富集特征</h2>
+  <div class="entry-title-en">Over-representation of functional genomic regions in runs of homozygosity</div>
+
+  <div class="author-line">
+    <strong>Taylor, R. S.等</strong> · 加拿大环境与气候变化部；特伦特大学
+  </div>
+
+  
+  <div class="lead-line">驯鹿近交水平升高伴随功能区域在ROH中的比例上升，强有害变异则在ROH内稀缺。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/7ae653ca1f_1.jpg" alt="纯合片段中功能基因组区域的过度富集特征 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">野生动物群体常以基因组近交指标评估脆弱性，功能区域与中性区域受近交影响的具体差异仍待明确。该研究利用84份具有不同群体动态历史的北极与荒原驯鹿（<em>Rangifer tarandus</em>）全基因组重测序数据，采用两类方法识别潜在功能变异与有害变异，评估长纯合片段（ROH）相对于基因区域的分布特征。结果显示，不同群体近交水平与其历史动态相符。随近交程度升高，功能区域在ROH中所占比例高于全基因组平均ROH水平，长度大于1Mb的ROH内基因密度更高，强有害变异在ROH内出现较少。低重组区域协同适应等位基因的保留与强有害纯合变异的清除共同塑造了这一格局。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">驯鹿</span><span class="tag">全基因组重测序</span><span class="tag">ROH</span><span class="tag">有害变异检测</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>基于84份全基因组数据区分功能区域与强有害变异，揭示大于1Mb的ROH内基因密度升高而强有害变异比例偏低的分化格局，量化了近交程度上升时功能区域ROH比例的增长规律。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可借鉴其区分中性区、功能区与强有害变异的ROH富集检验设计，用于新疆沙冬青等荒漠濒危灌木小群体近交衰退与遗传负荷评估，避免单一全基因组ROH均值掩盖功能位点风险。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://www.biorxiv.org/content/10.64898/2026.12.14.773983v1" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Taylor R S, Manseau M, Keobouasone S, et al. Over-representation of functional genomic regions in runs of homozygosity[J/OL]. bioRxiv, 2026[2026-12-22]. https://doi.org/10.64898/2026.12.14.773983.">引用</button>
+    
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">GitHub (Perl, ★130)</span>
+    <span>2026-12-21</span>
+    
+  </div>
+
+  <h2 class="entry-title-zh">GET_HOMOLOGUES：多功能泛基因组与泛转录组分析软件包</h2>
+  <div class="entry-title-en">GET_HOMOLOGUES: a versatile software package for pan-genome analysis</div>
+
+  <div class="author-line">
+    <strong>Contreras-Moreira, B.等</strong> · 西班牙国家研究委员会奥拉代伊实验站；墨西哥国立自治大学基因组科学中心
+  </div>
+
+  
+  <div class="lead-line">集成多算法同源聚类与二项混合模型，支持植物基因组与转录组泛基因集构建。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/e74fb0fd0c_1.jpg" alt="GET_HOMOLOGUES：多功能泛基因组与泛转录组分析软件包 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">GET_HOMOLOGUES是基于Perl与R开发的开源泛基因组分析套件，包含蛋白序列聚类工具GET_HOMOLOGUES与核苷酸及转录本聚类工具GET_HOMOLOGUES-EST。软件集成双向最佳比对（BBH）、COGtriangles与OrthoMCL算法生成一致性同源基因簇，支持结合blastp比对参数、Pfam结构域扫描及局部共线性筛选微调聚类粒度。GET_HOMOLOGUES-EST在19个拟南芥（<em>Arabidopsis thaliana</em>）生态型基因组与转录组数据中完成基准测试，并应用于16个大麦（<em>Hordeum vulgare</em>）基因型转录本以及二穗短柄草（<em>Brachypodium distachyon</em>）与杂交短柄草（<em>Brachypodium hybridum</em>）泛基因组解析，可拟合泛基因集大小并划分主要与非主要基因。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">拟南芥</span><span class="tag">大麦</span><span class="tag">二穗短柄草</span><span class="tag">泛转录组</span><span class="tag">同源聚类</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>将三种同源聚类算法整合于统一命令行框架，提供针对真核植物高杂合或大基因组设计的EST与转录本聚类模块，可直接输出泛基因组生长模拟矩阵与种内平均核苷酸一致性矩阵。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>其GET_HOMOLOGUES-EST模块可直接对接多居群沙冬青转录组组装序列，低成本构建群体级泛转录组，用于划分主要基因与可变基因并配合Ka/Ks计算估算选择压力分化。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/eead-csic-compbio/get_homologues" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Contreras-Moreira B, Vinuesa P. GET_HOMOLOGUES: a versatile software package for pan-genome analysis[CP/OL]. GitHub, 2026[2026-12-22]. https://github.com/eead-csic-compbio/get_homologues.">引用</button>
+    
+    
+      <a class="btn" href="https://github.com/eead-csic-compbio/get_homologues" target="_blank" rel="noopener">开源代码</a>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">GitHub (Python, ★9)</span>
+    <span>2026-12-20</span>
+    
+  </div>
+
+  <h2 class="entry-title-zh">ROTIFER：面向比较基因组与序列挖掘的Python工具套件</h2>
+  <div class="entry-title-en">ROTIFER: Rapid Open-source Tools and Infrastructure For data Exploration and Research</div>
+
+  <div class="author-line">
+    <strong>Nicastro, G. G.等</strong> · 美国国家生物技术信息中心；圣保罗大学
+  </div>
+
+  
+  <div class="lead-line">统一封装数据库批量检索、基因邻域提取与多软件结构域比对结果解析。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/396718c466_1.jpg" alt="ROTIFER：面向比较基因组与序列挖掘的Python工具套件 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">ROTIFER是一套基于Python的比较基因组与生物序列分析基础设施，结合可复用函数库与命令行工具，以简化多步骤流程构建。其rotifer.db模块为NCBI、UniProt及本地镜像库提供统一游标接口，支持单条至数千条序列登录号的批量抓取与失败重试。基因组上下文工具acc2operon、neighborhood_explorer与context2network可提取目标蛋白周边基因并转化为结构化表格与共现网络。同时集成hmmer2table、hhsuite2table、blast2table与domain2architecture，可将HMMER、HH-suite、MMseqs2与BLAST检索结果转为表格并绘制蛋白结构域排布图。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">比较基因组</span><span class="tag">基因邻域分析</span><span class="tag">结构域注释</span><span class="tag">Python</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>通过统一游标与表格化转换器打通序列检索、多软件同源搜索、邻域基因挖掘与结构域可视化环节，支持在Conda环境中协同调用MMseqs2、Foldseek与MAFFT等高频工具。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可用于抗冻蛋白（AFP）与低温响应基因家族的多物种同源检索与旁系同源邻域比较，自动化提取候选基因上下游保守调控区间并批量绘制跨豆科物种的结构域演化图谱。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/leepusp/rotifer" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Nicastro G G, Aravind L, de Souza R F, et al. ROTIFER: Rapid Open-source Tools and Infrastructure For data Exploration and Research[CP/OL]. GitHub, 2026[2026-12-22]. https://github.com/leepusp/rotifer.">引用</button>
+    
+    
+      <a class="btn" href="https://github.com/leepusp/rotifer" target="_blank" rel="noopener">开源代码</a>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">GitHub (R, ★6)</span>
+    <span>2026-12-15</span>
+    
+  </div>
+
+  <h2 class="entry-title-zh">GenomicBreaks：全基因组两两比对断点分析R包</h2>
+  <div class="entry-title-en">GenomicBreaks: Pairwise Alignment Breakpoint Analysis</div>
+
+  <div class="author-line">
+    <strong>Plessy, C.等</strong> · 冲绳科学技术大学院大学
+  </div>
+
+  
+  <div class="lead-line">基于Bioconductor解析成对全基因组比对结果，量化染色体重排断点与共线性。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/3ce7eb0c42_1.jpg" alt="GenomicBreaks：全基因组两两比对断点分析R包 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">GenomicBreaks是基于R与Bioconductor库开发的开源软件包，用于解析进化过程中基因顺序发生高度重排的物种间全基因组两两比对文件。该工具针对nf-core的pairgenomealign成对全基因组比对流程输出格式进行了专门优化，同时兼容其他主流比对工具生成的比对结果。通过读取同源染色体或scaffold上的连续比对区块，软件包可定位倒位、易位等染色体重排断点，计算大尺度共线性保守指数，并对跨物种同源区域重排特征进行统计与可视化展示。项目遵循语义化版本控制，并提供完整入门文档与测试示例。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">比较基因组</span><span class="tag">全基因组比对</span><span class="tag">断点分析</span><span class="tag">共线性</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>将全基因组非编码与编码区成对比对结果转化为断点坐标与重排指标，无缝衔接nf-core标准化比对流程，适合在基因顺序高度打乱的远缘物种间量化宏观共线性保存程度。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适合在豆科植物与近缘物种染色体级组装比较中替代单纯基于蛋白对的微共线性分析，精确测定基因组倒位与大片段重排断点，为全基因组复制后亚基因组分化研究提供工具。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/oist/GenomicBreaks" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Plessy C. GenomicBreaks: Pairwise Alignment Breakpoint Analysis[CP/OL]. GitHub, 2026[2026-12-22]. https://github.com/oist/GenomicBreaks.">引用</button>
+    
+    
+      <a class="btn" href="https://github.com/oist/GenomicBreaks" target="_blank" rel="noopener">开源代码</a>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">GitHub (Python, ★6)</span>
+    <span>2026-12-10</span>
+    
+  </div>
+
+  <h2 class="entry-title-zh">ZOMBI2：物种、基因组、序列与性状进化模拟Python库</h2>
+  <div class="entry-title-en">ZOMBI2: A Python library for simulating the evolution of species, genomes, sequences and traits</div>
+
+  <div class="author-line">
+    <strong>Davín, A. A.</strong> · ZOMBI2开发团队
+  </div>
+
+  
+  <div class="lead-line">面向系统发育基因组学的Python模拟库，联合生成物种树、基因重排、序列与性状。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-22/08a5e8c627_1.jpg" alt="ZOMBI2：物种、基因组、序列与性状进化模拟Python库 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">ZOMBI2是经典进化模拟器ZOMBI的Python重构与升级版本，用于从头模拟物种、基因组、分子序列与表型性状的协同演化过程。前代框架支持在含灭绝谱系的生灭过程物种树上，采用Gillespie算法模拟基因重复、起源、倒位、转座、丢失及水平转移等基因组水平事件，并显式刻画可变长度基因间区与基因树-物种树调和关系。新版ZOMBI2以模块化Python库形式组织并拓展性状演化模拟功能，配套系统发育树、基因组演化操作指南，便于在可控基准数据下验证比较基因组、泛基因集动态与系统发育推断方法。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">进化模拟</span><span class="tag">系统发育基因组</span><span class="tag">基因获得与丢失</span><span class="tag">Python</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>将物种树生灭过程、灭绝谱系、基因组结构重排事件与连续序列及性状演化整合于同一Python接口，可直接输出真实基因树-物种树调和基准数据集，便于测试新算法灵敏度与假阳性率。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可在估算荒漠豆科植物泛基因组基因获得与丢失速率、以及基因家族扩张收缩统计显著性时，用于生成已知参数的零模型模拟数据，校验所选生信流程的推断偏差。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/AADavin/ZOMBI2" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Davín A A. ZOMBI2: A Python library for simulating the evolution of species, genomes, sequences and traits[CP/OL]. GitHub, 2026[2026-12-22]. https://github.com/AADavin/ZOMBI2.">引用</button>
+    
+    
+      <a class="btn" href="https://github.com/AADavin/ZOMBI2" target="_blank" rel="noopener">开源代码</a>
+    
+  </div>
+</article>
+
+
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">动态</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">论文</span>
+    <span class="journal">Molecular Biology and Evolution</span>
+    <span>2026-12-18</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">家牛多组织调控图谱揭示群体分化的非编码变异特征</h2>
+  <div class="entry-title-en">A multi-tissue regulatory atlas reveals population-differentiated noncoding variation in cattle</div>
+
+  
+  <div class="author-line">
+    <strong>Fuwen Wang, AiXin Li, Weixuan Xiang等</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">家牛多数遗传变异位于非编码区。研究整合208份ATAC-seq、112份组蛋白修饰和8份启动子捕获Hi-C数据，定义499326个顺式调控元件，占常染色体10.05%。组织特异性元件以远端增强子为主，转座元件富集于增强子区域。群体分化变异显著富集于调控区。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>整合328份多组学图谱数据定义499326个顺式调控元件，覆盖常染色体10.05%。揭示转座元件参与增强子演化及群体分化变异富集规律。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可借鉴ATAC-seq联合群体基因组分析的策略，解析新疆沙冬青等荒漠濒危植物非编码调控区变异与局部适应、低温响应基因表达调控的关联。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.1093/molbev/msag315" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="WANG F, LI A, XIANG W, et al. A multi-tissue regulatory atlas reveals population-differentiated noncoding variation in cattle[J]. Molecular Biology and Evolution, 2026. DOI:10.1093/molbev/msag315.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">论文</span>
+    <span class="journal">Molecular Biology and Evolution</span>
+    <span>2026-12-18</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">比较基因组与转录组揭示鼠形亚目啮齿动物独居行为的趋同转录机制</h2>
+  <div class="entry-title-en">Comparative multi-omics reveals shared transcriptional mechanisms underlying solitary behavior in myomorph rodents</div>
+
+  
+  <div class="author-line">
+    <strong>Wei Qian, Kaizhe Huang, Peng Yang等</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">研究联合比较基因组与多脑区转录组，解析啮齿动物独居行为的趋同演化机制。基因组水平趋同事件有限，在Pitpna和Csmd3基因检出趋同氨基酸替换及神经功能假基因化。社会行为相关脑区mPFC、mPOA和NAc转录组检出独居物种显著的趋同下调表达。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>结合比较基因组与mPFC、mPOA、NAc三脑区转录组，区分了Pitpna和Csmd3等有限序列趋同与显著的趋同表达下调差异。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适合用于跨物种比较基因组与转录组联合分析，区分荒漠常绿灌木抗冻等趋同适应性状中，序列水平正向选择与基因表达调控趋同的相对贡献。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.1093/molbev/msag327" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="QIAN W, HUANG K, YANG P, et al. Comparative multi-omics reveals shared transcriptional mechanisms underlying solitary behavior in myomorph rodents[J]. Molecular Biology and Evolution, 2026. DOI:10.1093/molbev/msag327.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Python, ★24)</span>
+    <span>2026-12-14</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">BioKIT：分子序列、比对与基因组组装命令行分析工具包</h2>
+  <div class="entry-title-en">JLSteenwyk/BioKIT</div>
+
+  
+  <div class="author-line">
+    <strong>JLSteenwyk</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">BioKIT是一款开源Python命令行工具包，可通过PyPI包jlsteenwyk-biokit安装。工具覆盖序列比对、测序读段处理和基因组组装分析，适用于比较基因组学、进化生物学及分子序列批量统计，便于整合至自动化生信流程。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>轻量级Python命令行工具包，支持PyPI一键安装，集成分子序列比对、读段质量评估与基因组组装统计多项常用功能。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可用于荒漠植物群体基因组重测序、泛转录组序列比对与基因组组装质量评估的日常预处理，提升多物种比较进化分析的命令行批处理效率。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/JLSteenwyk/BioKIT" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="JLSTEENWYK. BioKIT: command-line toolkit for molecular sequence analysis[CP/OL]. (2026-12-14)[2026-12-18]. https://github.com/JLSteenwyk/BioKIT.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (C, ★18)</span>
+    <span>2026-12-16</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">Clann：基于超树算法的系统发育基因组信号解析工具</h2>
+  <div class="entry-title-en">ChrisCreevey/clann</div>
+
+  
+  <div class="author-line">
+    <strong>ChrisCreevey</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">Clann是一款采用C语言编写的系统发育基因组学开源工具，专注于利用超树方法解析多基因座系统发育信号。该工具支持从存在基因缺失或拓扑冲突的基因树集合中构建一致树与物种树，兼具高效的底层计算性能，适用于大规模比较基因组数据的进化关系推断及系统发育冲突评估。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>基于C语言实现的高效超树算法，可整合多基因树集合构建一致树与物种树，支持定量排查大规模系统发育基因组数据中的拓扑冲突。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适用于豆科植物比较基因组及抗冻蛋白等多基因家族进化树构建，可在直系同源基因缺失情况下稳定推断物种树与系统发育信号。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/ChrisCreevey/clann" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="CHRISCREEVEY. Clann: investigation of phylogenomic signal using supertrees[CP/OL]. (2026-12-16)[2026-12-18]. https://github.com/ChrisCreevey/clann.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Python, ★13)</span>
+    <span>2026-11-14</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">EdgeDepth：基于泛基因组参考图谱的性状关联分析工具</h2>
+  <div class="entry-title-en">lushjia/EdgeDepth</div>
+
+  
+  <div class="author-line">
+    <strong>lushjia</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">EdgeDepth是一款基于Python开发的泛基因组图谱性状关联分析工具，面向人类泛基因组参考图谱设计。该工具结合全基因组重测序和RNA-seq转录组数据，在变异图框架下执行基因型与表型关联分析及表达数量性状位点解析，克服了单一线性参考基因组对结构变异表征的局限。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>Python实现的变异图关联分析工具，融合WGS与RNA-seq数据开展图泛基因组性状关联及eQTL检测，提升结构变异解析能力。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可迁移至植物群体级泛基因组与泛转录组分析，用于关联荒漠植物结构变异、共有及可变基因表达分化与耐寒抗旱等适应性表型。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/lushjia/EdgeDepth" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="LUSHJIA. EdgeDepth: trait association analyses on the Human Pangenome Reference[CP/OL]. (2026-11-14)[2026-12-18]. https://github.com/lushjia/EdgeDepth.">引用</button>
+    
+  </div>
+</article>
+
+
+
+
+
+  </main>
+
+  <div id="lightbox" class="lightbox" title="点击关闭">
+    <img id="lightboxImg" src="" alt="原文配图大图">
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
