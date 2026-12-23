@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>2026-12-23 · 文献日报</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">文献日报</a>
+      <nav class="nav">
+        <a href="../index.html" class="active">日报</a>
+        <a href="../archive.html" class="">归档</a>
+        <a href="../weekly.html" class="">周报</a>
+        <button id="themeToggle" class="theme-btn" type="button">浅色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="paper-shell">
+    
+
+
+  
+  
+
+
+<header class="article-header">
+  <h1>被子植物家族共表达预测胁迫，披碱草干旱代谢分化，蒺藜苜蓿碳氮平衡，石斛碱进化</h1>
+  <div class="wx-meta-row">
+    <span>2026-12-23</span>
+    
+      <a class="date-link" href="../days/2026-12-22.html">上一期</a>
+    
+    
+    
+    <select id="dateSelect" class="date-select" aria-label="选择历史日期">
+      
+        <option value="../days/2026-12-23.html" selected>2026-12-23</option>
+      
+        <option value="../days/2026-12-22.html" >2026-12-22</option>
+      
+        <option value="../days/2026-12-21.html" >2026-12-21</option>
+      
+        <option value="../days/2026-12-20.html" >2026-12-20</option>
+      
+        <option value="../days/2026-12-19.html" >2026-12-19</option>
+      
+        <option value="../days/2026-12-18.html" >2026-12-18</option>
+      
+        <option value="../days/2026-12-16.html" >2026-12-16</option>
+      
+        <option value="../days/2026-12-15.html" >2026-12-15</option>
+      
+        <option value="../days/2026-12-14.html" >2026-12-14</option>
+      
+        <option value="../days/2026-12-13.html" >2026-12-13</option>
+      
+        <option value="../days/2026-12-12.html" >2026-12-12</option>
+      
+        <option value="../days/2026-12-11.html" >2026-12-11</option>
+      
+        <option value="../days/2026-12-10.html" >2026-12-10</option>
+      
+        <option value="../days/2026-12-09.html" >2026-12-09</option>
+      
+    </select>
+    
+  </div>
+
+  
+  <figure class="cover-wrap">
+    <img class="zoomable-img" src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-81181-5/MediaObjects/41467_2026_81181_Fig1_HTML.png" alt="基因家族共表达网络提升被子植物跨物种胁迫响应预测精度" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+    <figcaption class="cover-cap">基因家族共表达网络提升被子植物跨物种胁迫响应预测精度</figcaption>
+  </figure>
+  
+
+  <p class="overview-text">今日精读聚焦基因家族水平共表达网络在跨被子植物物种胁迫响应预测中的应用。速览涵盖北方多年生禾草干旱转录与代谢分化、豆科模式植物碳氮平衡信号、石斛属倍半萜合酶进化起源、野生玉蜀黍同质园固氮性状变异以及番茄盐碱胁迫非编码调控网络。</p>
+</header>
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">精读</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">Nature Communications</span>
+    <span>2026-12-21</span>
+    <span>DOI:10.1038/s41467-026-81181-5</span>
+  </div>
+
+  <h2 class="entry-title-zh">基因家族共表达网络提升被子植物跨物种胁迫响应预测精度</h2>
+  <div class="entry-title-en">Coexpression between gene families improves prediction of stress response across angiosperms</div>
+
+  <div class="author-line">
+    <strong>Michael J. Passalacqua等</strong> · 冷泉港实验室基因组学系（Genomics Department, Cold Spring Harbor Laboratory）；多伦多大学生理学系与唐纳利细胞及生物分子研究中心（Department of Physiology and Donnelly Centre for Cellular and Biomolecular Research, University of Toronto）
+  </div>
+
+  <div class="lead-line">家族水平共表达消除重复基因重连噪声，远缘被子植物胁迫预测精度最高提升700%</div>
+
+  
+  <div class="tag-row">
+    <span class="tag">共表达网络</span><span class="tag">基因家族</span><span class="tag">被子植物进化</span><span class="tag">跨物种胁迫预测</span>
+  </div>
+  
+
+  <div class="subhead">科学问题</div>
+  <p class="prose">被子植物在135Mya演化历程中伴随高频全基因组复制与转座子扩张，保留大量部分冗余的旁系同源基因，跨物种一对一直系同源基因数量远少于178Mya起源的哺乳动物。传统基因水平共表达比较易将旁系同源基因间的局部表达重连误判为功能分化，阻碍了拟南芥（<em>Arabidopsis thaliana</em>）调控知识向非模式物种迁移。前人多依赖事后富集分析归类保守模块，缺少在网络构建前端直接融合家族信息的量化方法。本文提出假设：将同源家族内成员表达量均值化后构建家族共表达网络，可滤除重复基因重连噪声，在远缘被子植物间维持更高的调控保守性并提高胁迫响应预测准确率。</p>
+
+  <div class="subhead">样本与数据</div>
+  <p class="prose">研究整合多源公开基因表达与直系同源数据集，涵盖拟南芥、二穗短柄草（<em>Brachypodium distachyon</em>）、大豆（<em>Glycine max</em>）等13个被子植物物种，并引入人类（<em>Homo sapiens</em>）及相关哺乳动物谱系作为对照，比较全基因组复制差异对一对一配对规模的影响。保守性分析纳入拟南芥与其他被子植物间434032对直系同源基因（涵盖一对一与多对多扩增家族），另抽取32782对一对一直系同源基因检验分化时间梯度。胁迫预测实验设置7对物种组合与5种胁迫条件，重点剖析分化逾160Mya的二穗短柄草地上部与大豆叶片的涝害胁迫转录响应。功能模块分析在13个物种间按基因本体（GO）分组，比较核糖体、光合作用、激素信号与次生代谢等类别的调控稳定性。</p>
+
+  <div class="subhead">分析方法与软件</div>
+  <p class="prose">研究以斯皮尔曼（Spearman）秩相关系数构建跨物种共表达网络。基因水平流程直接计算全部成对基因的相关性；家族水平流程先对同一物种内各直系同源基因家族全部成员的表达量求均值，再计算家族均值矩阵的成对斯皮尔曼相关系数，屏蔽家族内部旁系同源基因重连带来的噪声。保守性评分采用前10个共表达伙伴相似度的受试者工作特征曲线下面积（AUROC），以0.5表征随机期望、1表征完全保守。为排除统计聚合效应，研究同步构建随机拼凑基因家族作为阴性对照，验证古老基因家族保守性的真实性。跨物种胁迫预测采用一致性比值评估，计算双物种间同向调控（同时上调或同时下调）与反向调控（方向相反）基因或家族数量的比值，横向比较一对一配对法与家族均值法的预测精度。最后在13个物种间对基因本体（GO）分组套用同一计算流程，解析不同功能模块的进化稳定性差异。</p>
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-81181-5/MediaObjects/41467_2026_81181_Fig2_HTML.png" alt="基因家族共表达网络提升被子植物跨物种胁迫响应预测精度 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <div class="subhead">主要结果</div>
+  <p class="prose">家族规模统计显示，拟南芥平均每家族含2.76个基因，人类仅为2.05个，被子植物跨物种一对一直系同源配对数量明显少于哺乳动物。在434032对直系同源基因中，一对一基因平均共表达保守性接近0.90，多对多扩增家族基因降至约0.78。32782对一对一基因在100Mya分化跨度内（单子叶物种聚集于160Mya节点）平均保守性仅下降0.03，受强纯化选择约束，随进化距离拉大其分布离散度增加。采用家族水平聚合后，最古老基因家族的共表达保守性维持在0.85附近，随机拼凑家族无法复现该信号。跨物种胁迫预测显示，7对物种与5种胁迫的响应一致性比值较一对一方法翻倍，预测增益随分化时间递增，远缘物种间扰动预测最高提升700%。二穗短柄草地上部与大豆叶片涝害对比中，一对一方法的一致性比值为3.06，家族水平法增至5.125。乙烯响应因子家族与赤霉素分解代谢酶家族在双物种中一致上调，赤霉素合成酶家族一致下调，对应通气组织形成与茎伸长抑制生理响应；过氧化物酶家族在二穗短柄草中上调、大豆中下调，与近缘物种玉米通气组织形成关联一致，指示真实功能创新。13个物种的GO模块对比区分出核糖体与光合作用等深度保守模块，以及激素信号与次生代谢等跨物种重连模块。</p>
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-81181-5/MediaObjects/41467_2026_81181_Fig3_HTML.png" alt="基因家族共表达网络提升被子植物跨物种胁迫响应预测精度 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <div class="subhead">研究局限</div>
+  <p class="prose">该方法在样本异质性与功能边界上存在约束。正文节选未逐一列出7对物种组合与5种胁迫实验的具体样本量及生物学重复规模，公开转录组在发育阶段与采样组织（如二穗短柄草地上部对比大豆叶片）上存在不对称性，跨组织对比易混杂器官特异性表达信号。家族均值聚合依赖同源成员功能冗余前提，应用于已出现明显亚功能化或表达生态位分化的扩增家族时，会平滑掉个别成员的特异调控转变，影响单基因精细解析精度。原文关于乙烯响应因子与过氧化物酶家族在涝害适应中的调控推断基于表达相关性统计，缺少原植株突变体或过表达表型验证，具体生理功能尚待实验证实。</p>
+  
+
+  <div class="subhead">研究参考</div>
+  <p class="prose">该方法可直接迁移至荒漠常绿灌木与濒危豆科植物的比较转录组、抗冻调控及保护成效评估。针对新疆沙冬青（<em>Ammopiptanthus nanus</em>）抗冻蛋白家族与ICE-CBF-COR低温响应基因等高拷贝扩增家族，联用大豆与拟南芥开展跨物种响应预测时，可先构建家族均值共表达矩阵并与一对一直系同源法对照，筛除重复基因重连噪声，定位低温保守模块与荒漠特异进化分支。开展迁地保护与就地保护转录组评估时，可依据GO分组分别计算核糖体、光合作用等保守模块与激素信号、次生代谢等重连模块的表达相关性，定量刻画迁地栽培下适应性调控的维持程度与偏移方向。在群体泛转录组研究中，可将家族水平AUROC保守性评分与选择压力指标联合分析，为非模式濒危植物功能模块注释与种质保育评价提供量化路线。</p>
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.1038/s41467-026-81181-5" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Passalacqua M J, Sallam A, Gillis J. Coexpression between gene families improves prediction of stress response across angiosperms[J]. Nature Communications, 2026. DOI:10.1038/s41467-026-81181-5.">引用</button>
+    
+    
+  </div>
+</article>
+
+
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">速览</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">Frontiers in Plant Science</span>
+    <span>2026-12-21</span>
+    <span>DOI:10.3389/fpls.2026.2005623</span>
+  </div>
+
+  <h2 class="entry-title-zh">转录组与代谢组联合解析两种披碱草属植物的抗旱关键途径</h2>
+  <div class="entry-title-en">Integrated transcriptome and metabolome analysis reveals key drought-tolerance pathways in two <em>Elymus</em> species under drought stress</div>
+
+  <div class="author-line">
+    <strong>Xiaolei Li等</strong> · 内蒙古农业大学农学院；内蒙古自治区农牧业技术推广中心
+  </div>
+
+  
+  <div class="lead-line">老芒麦综合耐旱性强于加拿大披碱草，两者分别依托苯丙烷黄酮与谷胱甘肽途径应对干旱。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="https://www.frontiersin.org/files/Articles/2005623/xml-images/fpls-17-2005623-g001.webp" alt="转录组与代谢组联合解析两种披碱草属植物的抗旱关键途径 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">干旱胁迫严重制约北方多年生禾草生长。该研究利用PEG-6000模拟干旱处理异源四倍体加拿大披碱草（<em>Elymus canadensis</em>）与老芒麦（<em>Elymus sibiricus</em>），测定叶片相对含水量、叶绿素、渗透调节物质、细胞膜透性与抗氧化酶活性，并联合转录组与代谢组比较响应差异。隶属函数综合评价显示老芒麦耐旱性强于加拿大披碱草。两物种共有557个差异表达基因，主要富集于光合作用与碳代谢通路。加权基因共表达网络分析（WGCNA）鉴定出brown与turquoise两个与抗旱生理指标密切相关的模块。代谢分化显示，加拿大披碱草主要依赖谷胱甘肽抗氧化系统、光合碳固定、乙醛酸代谢及吲哚生物碱合成，老芒麦主要依托苯丙烷-黄酮类生物合成通路缓解氧化损伤。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">加拿大披碱草</span><span class="tag">老芒麦</span><span class="tag">转录组与代谢组联合分析</span><span class="tag">WGCNA共表达网络</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>鉴定557个跨物种保守干旱差异基因及brown、turquoise两个生理性状相关模块，区分老芒麦的苯丙烷-黄酮路线与加拿大披碱草的谷胱甘肽抗氧化路线。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>多物种同条件模拟干旱下将隶属函数生理评价、WGCNA模块与次生代谢差异结合，可直接迁移至荒漠灌木不同种源或迁地材料抗逆表型与调控网络比较。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.3389/fpls.2026.2005623" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Li X, Zong H, Jia X, et al. Integrated transcriptome and metabolome analysis reveals key drought-tolerance pathways in two Elymus species under drought stress[J]. Frontiers in Plant Science, 2026, 17: 2005623. DOI:10.3389/fpls.2026.2005623.">引用</button>
+    
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">bioRxiv (plant biology)</span>
+    <span>2026-12-20</span>
+    <span>DOI:10.64898/2026.12.14.773940</span>
+  </div>
+
+  <h2 class="entry-title-zh">SUNN介导的信号调控蒺藜苜蓿地上部碳氮平衡与共生固氮</h2>
+  <div class="entry-title-en">SUNN-mediated signaling modulates shoot carbon-nitrogen balance and symbiotic nitrogen fixation in <em>Medicago truncatula</em></div>
+
+  <div class="author-line">
+    <strong>Yuchen Wang等</strong> · 伊利诺伊大学厄巴纳-香槟分校植物生物学系；伊利诺伊大学厄巴纳-香槟分校农业与生物工程系
+  </div>
+
+  
+  <div class="lead-line">蒺藜苜蓿SUNN激酶调控根瘤发育，在高浓度CO2及足氮条件下维持地上部碳氮平衡。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-23/5b840f0004_1.jpg" alt="SUNN介导的信号调控蒺藜苜蓿地上部碳氮平衡与共生固氮 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">豆科植物通过根瘤自主调控通路平衡共生固氮与植株生长。模式豆科植物蒺藜苜蓿（<em>Medicago truncatula</em>）的类受体激酶SUNN感知根源肽信号并反馈调控地上部信号以限制根瘤数量。前期观察到sunn-1突变体根瘤增多，伴随生物量下降及氮响应可塑性降低。该研究设置两个CO2浓度梯度与不同供氮水平的析因试验，结合生理测定与地上部转录组分析，解析SUNN在碳氮信号整合中的作用。结果显示，在供氮充足且CO2浓度升高条件下，sunn-1突变体生物量低于野生型。综合生理与转录结果，SUNN介导的自主调控作用于根瘤发育控制，同时参与维持地上部碳氮代谢平衡。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">蒺藜苜蓿</span><span class="tag">析因试验设计</span><span class="tag">突变体生理测定</span><span class="tag">转录组分析</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>将氮水平与CO2浓度设为双因子处理，揭示蒺藜苜蓿SUNN类受体激酶在足氮与高CO2环境下对地上部生物量与碳氮响应可塑性的系统性调控。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>同为豆科植物，新疆沙冬青等荒漠豆科灌木在贫瘠生境与迁地富氮环境切换时存在显著碳氮分配差异，该双因子转录组设计有助于评估养分可塑性。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://www.biorxiv.org/content/10.64898/2026.12.14.773940v1" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Wang Y, Singh A, De Silva K, et al. SUNN-mediated signaling modulates shoot carbon-nitrogen balance and symbiotic nitrogen fixation in Medicago truncatula[EB/OL]. bioRxiv, 2026-12-20. DOI:10.64898/2026.12.14.773940.">引用</button>
+    
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">Nature Communications</span>
+    <span>2026-12-21</span>
+    <span>DOI:10.1038/s41467-026-80578-6</span>
+  </div>
+
+  <h2 class="entry-title-zh">差异进化的倍半萜合酶决定石斛属植物石斛碱积累的自然变异</h2>
+  <div class="entry-title-en">Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in <em>Dendrobium</em> plants</div>
+
+  <div class="author-line">
+    <strong>Ming-Yue Shang等</strong> · 成都中医药大学西南特色中药资源国家重点实验室；中国科学院昆明植物研究所
+  </div>
+
+  
+  <div class="lead-line">石斛属COS与CAS分化决定石斛碱合成，保守残基I295控制倍半萜环化立体构型。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-23/04c40186cd_1.jpg" alt="差异进化的倍半萜合酶决定石斛属植物石斛碱积累的自然变异 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">特征倍半萜生物碱石斛碱在石斛属（<em>Dendrobium</em>）内呈物种特异性分布，其生物合成与进化起源长期未知。该研究从6个代表性石斛属物种中鉴定出3个(+)-copaborneol合酶（COS）与5个同源τ-cadinol合酶（CAS）。病毒诱导基因沉默、同位素标记及基因表达与代谢物积累关联分析证实COS参与石斛碱生物合成。冷冻电镜结构解析结合分子动力学模拟显示，双环碳正离子中间体的C6-H立体取向与C3-C7距离决定产物形成，COS保守残基I295调控后续3,7-环化反应。该研究同时利用微生物体系异源合成(+)-copaborneol以开展活性评估，其在原植株自然生理条件下的效应仍待进一步验证。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">石斛属</span><span class="tag">冷冻电镜与分子动力学模拟</span><span class="tag">病毒诱导基因沉默</span><span class="tag">进化分析</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>从6个石斛属物种鉴定3个COS与5个CAS同源酶，定位决定3,7-环化立体选择性的保守氨基酸残基I295，揭示近缘种次生代谢物自然变异的结构与进化根源。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>结合近缘种同源基因系统进化、关键位点结构模拟与功能验证的研究路线，可直接参考于植物抗冻蛋白家族正向选择位点与冰晶结合活性的机制解析。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.1038/s41467-026-80578-6" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Shang M Y, Wang J, Tang X, et al. Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants[J]. Nature Communications, 2026, 17: 80578. DOI:10.1038/s41467-026-80578-6.">引用</button>
+    
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">bioRxiv (ecology)</span>
+    <span>2026-12-17</span>
+    <span>DOI:10.64898/2026.12.17.774771</span>
+  </div>
+
+  <h2 class="entry-title-zh">解析野生玉蜀黍属类群的固氮性状多样性与固氮速率分化</h2>
+  <div class="entry-title-en">Unraveling the diversity of N-fixing traits and fixation rates in wild <em>Zea</em> taxa</div>
+
+  <div class="author-line">
+    <strong>Keyvan Maleki等</strong> · 俄亥俄州立大学
+  </div>
+
+  
+  <div class="lead-line">同质园试验显示玉蜀黍祖先类群气生根更发达，单位面积绝对固氮量高于非祖先类群。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-23/2a2ad369d1_1.jpg" alt="解析野生玉蜀黍属类群的固氮性状多样性与固氮速率分化 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">玉米气生根黏液中的固氮微生物可介导生物固氮。该研究在田间同质园条件下种植7个野生玉蜀黍属（<em>Zea</em>）类群共28份种质，其中包含18份栽培玉米祖先类群与10份非祖先类群，评估气生根发育、黏液产量、组织氮含量及大气氮获取比例的分化。结果显示，祖先类群墨西哥类玉米（<em>Zea mays</em> ssp. <em>mexicana</em>）与小颖类玉米（<em>Zea mays</em> ssp. <em>parviglumis</em>）的气生根发育程度及单位面积绝对固氮量估算值高于非祖先类群。黏液产量在两类群内均存在明显变异，非祖先类群多年生类玉米（<em>Zea perennis</em>）具有最高组织氮浓度。大气氮获取比例在类群间未见明显分化，生物量与组织氮浓度差异可能主导了绝对固氮量变异。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">玉蜀黍属</span><span class="tag">墨西哥类玉米</span><span class="tag">小颖类玉米</span><span class="tag">同质园试验</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>在同质园评估28份野生玉蜀黍属种质，区分了气生根形态、黏液产量、组织氮浓度与绝对固氮量在祖先类群与非祖先类群间的分化特征。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>同质园多居群对照试验是剥离环境可塑性与遗传分化的标准方案，适合用于评价濒危荒漠灌木迁地保护群体能否保留原生境适应性性状及氮利用效率。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://www.biorxiv.org/content/10.64898/2026.12.17.774771v1" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Maleki K, Connolly L, Lorenz N, et al. Unraveling the diversity of N-fixing traits and fixation rates in wild Zea taxa[EB/OL]. bioRxiv, 2026-12-17. DOI:10.64898/2026.12.17.774771.">引用</button>
+    
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">BMC Genomics</span>
+    <span>2026-12-21</span>
+    <span>DOI:10.1186/s12864-026-13662-2</span>
+  </div>
+
+  <h2 class="entry-title-zh">转录组分析揭示番茄在盐碱胁迫下响应抗坏血酸的lncRNA关联网络</h2>
+  <div class="entry-title-en">Transcriptome analysis revealed lncRNA-associated networks in tomato responses to ascorbic acid under saline-alkaline stress</div>
+
+  <div class="author-line">
+    <strong>Weilin Cao等</strong> · 鲁东大学农林工程研究院
+  </div>
+
+  
+  <div class="lead-line">番茄在盐碱胁迫与抗坏血酸处理下鉴定3817个lncRNA及46组候选调控对。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-23/d2ac4e2e1b_1.jpg" alt="转录组分析揭示番茄在盐碱胁迫下响应抗坏血酸的lncRNA关联网络 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">盐碱胁迫严重限制番茄（<em>Solanum lycopersicum</em>）生长。该研究对番茄幼苗分别施加盐碱胁迫、抗坏血酸及二者联合处理，于4h与8h测定丙二醛、过氧化氢、超氧阴离子及相对电导率，并开展RNA测序。抗坏血酸可部分缓解盐碱诱导的生理损伤。转录组共鉴定3817个长链非编码RNA（lncRNA）与26115个mRNA，8h时的表达变动幅度大于4h。依据表达模式，lncRNA被划分为盐碱响应型、反向响应型、增强型与复合型四类。结合顺式/反式靶基因预测与WGCNA分析，筛选出46组候选lncRNA-mRNA关联，涉及35个lncRNA与43个mRNA，功能富集于氧化还原稳态、苯丙烷生物合成及过氧化物酶活性，部分基因表达趋势经RT-qPCR验证。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">番茄</span><span class="tag">RNA测序</span><span class="tag">WGCNA共表达网络</span><span class="tag">lncRNA靶基因预测</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>跨4-8h时序鉴定3817个lncRNA并按响应模式分为四类，通过顺反式靶基因预测联合WGCNA锁定46组氧化还原与苯丙烷代谢相关的lncRNA-mRNA候选对。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>荒漠植物常同时面对盐碱、干旱与极端温差胁迫，将时序lncRNA分类与WGCNA靶基因网络结合的分析流程可拓展至沙冬青非编码低温响应调控挖掘。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.1186/s12864-026-13662-2" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="Cao W, Gan L, Du X, et al. Transcriptome analysis revealed lncRNA-associated networks in tomato responses to ascorbic acid under saline-alkaline stress[J]. BMC Genomics, 2026, 27: 13662. DOI:10.1186/s12864-026-13662-2.">引用</button>
+    
+    
+  </div>
+</article>
+
+
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">动态</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">论文</span>
+    <span class="journal">Frontiers in Plant Science</span>
+    <span>2026-12-21</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">绿萼凤仙花完整线粒体基因组特征解析与系统发育分析</h2>
+  <div class="entry-title-en">Complete mitochondrial genome of the <em>Impatiens chlorosepala</em>: characterization and phylogenetic analysis</div>
+
+  
+  <div class="author-line">
+    <strong>Guang-Lin Hu等</strong>
+  </div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="https://www.frontiersin.org/files/Articles/2005924/xml-images/fpls-17-2005924-g001.webp" alt="绿萼凤仙花完整线粒体基因组特征解析与系统发育分析 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <p class="prose">研究首次完成绿萼凤仙花（<em>Impatiens chlorosepala</em>）完整线粒体基因组组装与特征解析。该基因组由13条环状分子组成，总长396270bp，GC含量43.68%。全基因组注释66个基因，包括38个蛋白质编码基因、24个tRNA基因、3个rRNA基因与1个假基因，同时检测出91个简单重复序列，并开展了系统发育分析。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>首次报道凤仙花属线粒体基因组，揭示13条环状分子构成的396270bp复杂结构，完成38个蛋白质编码基因等66个基因注释与91个简单重复序列鉴定。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>多环状线粒体基因组组装、重复序列统计与系统发育分析流程可直接迁移至荒漠常绿灌木及濒危植物细胞器基因组解析、母系遗传标记开发与进化关系重建。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.3389/fpls.2026.2005924" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="HU G L, YANG R X, HUANG H, et al. Complete mitochondrial genome of the Impatiens chlorosepala: characterization and phylogenetic analysis[J]. Frontiers in Plant Science, 2026. DOI: 10.3389/fpls.2026.2005924.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">论文</span>
+    <span class="journal">Frontiers in Plant Science</span>
+    <span>2026-12-21</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">生理与转录组整合分析揭示马铃薯品种淀粉积累的源库代谢及转录特征</h2>
+  <div class="entry-title-en">Integrated physiological and transcriptomic analyses reveal source–sink metabolic and transcriptional features associated with starch accumulation in potato cultivars</div>
+
+  
+  <div class="author-line">
+    <strong>Yue Wang等</strong>
+  </div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="https://www.frontiersin.org/files/Articles/2026078/xml-images/fpls-17-2026078-g001.webp" alt="生理与转录组整合分析揭示马铃薯品种淀粉积累的源库代谢及转录特征 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <p class="prose">研究通过多年田间评价筛选3个高淀粉与3个低淀粉马铃薯（<em>Solanum tuberosum</em>）品种，于出苗后80天采集源叶与发育块茎，整合碳水化合物谱分析、比较转录组、WGCNA共表达网络及qRT-PCR验证，解析源库代谢与转录调控特征。成熟期高淀粉品种块茎淀粉含量达21.5%-22.2%。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>结合多年度田间筛选与出苗后80天源叶、块茎双组织取样，整合代谢测定、比较转录组、WGCNA与qRT-PCR，定位高淀粉品种21.5%-22.2%淀粉含量关联的共表达模块。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>源库双组织比较转录组、生理指标关联与WGCNA共表达网络分析流程，适用于荒漠常绿灌木季节性碳水化合物分配、迁地与就地保护表型可塑性评估及抗冻调控子网络挖掘。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.3389/fpls.2026.2026078" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="WANG Y, GAO Y, WANG Q, et al. Integrated physiological and transcriptomic analyses reveal source–sink metabolic and transcriptional features associated with starch accumulation in potato cultivars[J]. Frontiers in Plant Science, 2026. DOI: 10.3389/fpls.2026.2026078.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Jupyter Notebook, ★22)</span>
+    <span>2026-12-22</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">gEAR多组学基因表达数据归档与可视化平台</h2>
+  <div class="entry-title-en">IGS/gEAR</div>
+
+  
+  <div class="author-line">
+    <strong>IGS</strong>
+  </div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-23/16651b9df1_1.jpg" alt="gEAR多组学基因表达数据归档与可视化平台 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <p class="prose">gEAR由IGS团队基于Jupyter Notebook开发，是面向基因表达数据的归档与浏览门户。该平台兼容微阵列芯片、常规转录组与单细胞转录组数据，支持表达矩阵存储、跨数据集检索及交互式可视化展示，截至2026年12月22日在GitHub获22星。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>统一集成微阵列芯片、常规转录组与单细胞转录组数据，提供交互式检索与在线浏览界面，简化多批次表达谱对比流程。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可用于整理荒漠常绿灌木迁地与就地保护的常规转录组数据，辅助冬季与夏季季节性表达谱归档及跨组织对比展示。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/IGS/gEAR" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="IGS. IGS/gEAR[CP/OL]. (2026-12-22). https://github.com/IGS/gEAR.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Nextflow, ★22)</span>
+    <span>2026-12-22</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">Mira-nf模块化基因组组装与注释Nextflow流程</h2>
+  <div class="entry-title-en">CDCgov/Mira-nf</div>
+
+  
+  <div class="author-line">
+    <strong>CDCgov</strong>
+  </div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-23/09fb0c7ffc_1.jpg" alt="Mira-nf模块化基因组组装与注释Nextflow流程 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <p class="prose">Mira-nf由CDCgov团队基于Nextflow与nf-core规范构建，主要面向病毒基因组测序数据自动化处理。流程集成质控、迭代组装工具IRMA及基因组注释模块，支持流感病毒、呼吸道合胞病毒与新冠病毒数据分析，截至2026年12月22日在GitHub获22星。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>遵循nf-core标准化框架，利用Nextflow实现质控、组装与注释模块化调度，保障多批次测序数据可重复运行。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适合参考其Nextflow模块化调度与质量控制设计思路，迁移构建荒漠植物群体转录组或叶绿体基因组自动化分析流程。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/CDCgov/Mira-nf" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="CDCgov. CDCgov/Mira-nf[CP/OL]. (2026-12-22). https://github.com/CDCgov/Mira-nf.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Rust, ★9)</span>
+    <span>2026-12-17</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">tagalign无图压缩泛基因组长读长比对工具</h2>
+  <div class="entry-title-en">asulovar/tagalign</div>
+
+  
+  <div class="author-line">
+    <strong>asulovar</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">tagalign基于Rust语言编写，属于无图压缩泛基因组长读长全基因组比对工具。该软件采用Sampled Move-TAG索引方法，适配PacBio HiFi与牛津纳米孔长读长测序数据，用于高效率比对与结构变异检测，截至2026年12月17日在GitHub获9星。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>采用无图压缩索引与Rust高性能实现，规避传统泛基因组图构建高内存开销，兼顾PacBio HiFi与纳米孔长读长比对。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适用于新疆沙冬青（<em>Ammopiptanthus nanus</em>）等豆科荒漠植物泛基因组长读长重测序比对，加速群体结构变异鉴定。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/asulovar/tagalign" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="asulovar. asulovar/tagalign[CP/OL]. (2026-12-17). https://github.com/asulovar/tagalign.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (TeX, ★5)</span>
+    <span>2026-12-22</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">Sondovač低拷贝直系同源核基因探针设计脚本</h2>
+  <div class="entry-title-en">V-Z/sondovac</div>
+
+  
+  <div class="author-line">
+    <strong>V-Z</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">Sondovač由V-Z团队维护，用于从转录组与基因组浅层测序数据中筛选直系同源低拷贝核基因并设计靶向富集探针。该脚本服务于杂交捕获测序（Hyb-Seq）及系统发育基因组学分析，辅助非模式物种树构建与分类鉴定，截至2026年12月22日在GitHub获5星。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>直接整合转录组与浅层基因组数据挖掘低拷贝直系同源核基因，自动化生成靶向富集探针序列，适配非模式生物杂交捕获。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>可用于中亚干旱区沙拐枣属（<em>Calligonum</em>）或濒危灌木的低拷贝核基因探针开发，辅助系统发育基因组学与保护单元划分。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/V-Z/sondovac" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="V-Z. V-Z/sondovac[CP/OL]. (2026-12-22). https://github.com/V-Z/sondovac.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (R, ★133)</span>
+    <span>2026-12-23</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">Omics Playground多组学自助式可视化分析平台</h2>
+  <div class="entry-title-en">bigomics/omicsplayground</div>
+
+  
+  <div class="author-line">
+    <strong>bigomics</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">Omics Playground由bigomics团队基于R语言开发，定位为面向大规模组学数据的自助式可视化分析平台。系统集成转录组差异表达、功能富集及多种基因组学图表交互展示功能，降低代码编写门槛，截至2026年12月23日在GitHub已获133星关注。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>基于R语言生态构建无代码交互界面，覆盖转录组差异分析与多维可视化模块，GitHub标星达133次，社区应用成熟。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适合快速探索植物抗冻蛋白基因家族与低温响应转录组的表达分化模式，辅助迁地与就地保护样本的多组学交互绘图。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/bigomics/omicsplayground" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="bigomics. bigomics/omicsplayground[CP/OL]. (2026-12-23). https://github.com/bigomics/omicsplayground.">引用</button>
+    
+  </div>
+</article>
+
+
+
+
+
+  </main>
+
+  <div id="lightbox" class="lightbox" title="点击关闭">
+    <img id="lightboxImg" src="" alt="原文配图大图">
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
