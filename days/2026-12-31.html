@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>2026-12-31 · 文献日报</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">文献日报</a>
+      <nav class="nav">
+        <a href="../index.html" class="active">日报</a>
+        <a href="../archive.html" class="">归档</a>
+        <a href="../weekly.html" class="">周报</a>
+        <button id="themeToggle" class="theme-btn" type="button">浅色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="paper-shell">
+    
+
+
+  
+  
+
+
+<header class="article-header">
+  <h1>全基因组基因比对流程，琴叶与沙生拟南芥群体基因组库，莱芜猪肌内脂肪共表达网络</h1>
+  <div class="wx-meta-row">
+    <span>2026-12-31</span>
+    
+      <a class="date-link" href="../days/2026-12-30.html">上一期</a>
+    
+    
+    
+    <select id="dateSelect" class="date-select" aria-label="选择历史日期">
+      
+        <option value="../days/2026-12-31.html" selected>2026-12-31</option>
+      
+        <option value="../days/2026-12-30.html" >2026-12-30</option>
+      
+        <option value="../days/2026-12-29.html" >2026-12-29</option>
+      
+        <option value="../days/2026-12-28.html" >2026-12-28</option>
+      
+        <option value="../days/2026-12-27.html" >2026-12-27</option>
+      
+        <option value="../days/2026-12-26.html" >2026-12-26</option>
+      
+        <option value="../days/2026-12-25.html" >2026-12-25</option>
+      
+        <option value="../days/2026-12-24.html" >2026-12-24</option>
+      
+        <option value="../days/2026-12-23.html" >2026-12-23</option>
+      
+        <option value="../days/2026-12-22.html" >2026-12-22</option>
+      
+        <option value="../days/2026-12-21.html" >2026-12-21</option>
+      
+        <option value="../days/2026-12-20.html" >2026-12-20</option>
+      
+        <option value="../days/2026-12-19.html" >2026-12-19</option>
+      
+        <option value="../days/2026-12-18.html" >2026-12-18</option>
+      
+        <option value="../days/2026-12-16.html" >2026-12-16</option>
+      
+        <option value="../days/2026-12-15.html" >2026-12-15</option>
+      
+        <option value="../days/2026-12-14.html" >2026-12-14</option>
+      
+        <option value="../days/2026-12-13.html" >2026-12-13</option>
+      
+        <option value="../days/2026-12-12.html" >2026-12-12</option>
+      
+        <option value="../days/2026-12-11.html" >2026-12-11</option>
+      
+        <option value="../days/2026-12-10.html" >2026-12-10</option>
+      
+        <option value="../days/2026-12-09.html" >2026-12-09</option>
+      
+    </select>
+    
+  </div>
+
+  
+  <figure class="cover-wrap">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/c8c9f7cd28_1.jpg" alt="Genomes2Genes：基于Progressive Cactus全基因组比对的基因级分析流程" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'">
+    <figcaption class="cover-cap">Genomes2Genes：基于Progressive Cactus全基因组比对的基因级分析流程</figcaption>
+  </figure>
+  
+
+  <p class="overview-text">本期聚焦无参考全基因组比对基因分析流程、异交拟南芥属全球群体基因组资源及猪骨骼肌转录调控网络。Genomes2Genes流程实现Progressive Cactus比对结果向现存与祖先物种编码序列比对的转换，琴叶拟南芥与沙生拟南芥数据库整合1646份自然群体基因组，莱芜猪与杜洛克猪全转录组分析解析肌内脂肪沉积相关的共表达模块与ceRNA调控轴。</p>
+</header>
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">精读</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">bioRxiv</span>
+    <span>2026-12-29</span>
+    <span>DOI:10.64898/2026.11.08.765189</span>
+  </div>
+
+  <h2 class="entry-title-zh">Genomes2Genes：基于Progressive Cactus全基因组比对的基因级分析流程</h2>
+  <div class="entry-title-en">Genomes2Genes: A Progressive Cactus Gene Analysis Pipeline</div>
+
+  <div class="author-line">
+    <strong>Sanders, S. C. 等</strong> · 得克萨斯农工大学生态与进化生物学跨学科博士项目；得克萨斯农工大学生态与保护生物学系
+  </div>
+
+  <div class="lead-line">推出Genomes2Genes流程解析Progressive Cactus比对，在十字花科中检出2332个高置信从头起源基因。</div>
+
+  
+  <div class="tag-row">
+    <span class="tag">全基因组比对</span><span class="tag">Progressive Cactus</span><span class="tag">从头起源基因</span><span class="tag">祖先序列重建</span>
+  </div>
+  
+
+  <div class="subhead">科学问题</div>
+  <p class="prose">全基因组比对将多物种基因置于共同进化背景下，Progressive Cactus作为无参考基因组比对工具，运行时间随基因组数量呈线性扩展，且能在引导树每个内部节点重建祖先基因组序列。该工具输出的分层比对格式（HAL）为基于图的压缩结构，现有HAL工具集（如halSynteny与HALPER）局限于两两物种比对，Comparative Annotation Toolkit会重新引入单一参考基因组偏差，hal2maf仅导出MAF文件而不执行基因级解析。植物基因组普遍存在多倍化、高重复序列比例与高频DNA缺失，导致物种间共线性快速衰退。针对快速演化植物类群，学界缺少从HAL图比对直接提取并校验现生与祖先物种编码序列比对的自动化流程。本研究开发Genomes2Genes，将无参考图比对转化为经逐碱基验证的单基因密码子比对，用于在系统发育框架下精确追踪驱动从头起源基因诞生的使能突变。</p>
+
+  <div class="subhead">样本与数据</div>
+  <p class="prose">本研究选取21种十字花科植物与2种外类群共计23个高质量基因组构建测试数据集，覆盖模式植物拟南芥（<em>Arabidopsis thaliana</em>）、重要作物白菜（<em>Brassica rapa</em>）、十字花科早期分化物种阿拉伯岩芥菜（<em>Aethionema arabicum</em>），以及白花菜科的醉蝶花（<em>Tarenaya hassleriana</em>）与锦葵科的可可树（<em>Theobroma cacao</em>）2个外类群。23个物种的基因组组装及登录号整理于Zenodo仓库（DOI为10.5281/zenodo.22137464），采用物种树拓扑结构作为引导树，利用Progressive Cactus v3.2.1构建无参考全基因组比对。研究依托LINGUA流程在20个主支十字花科物种中鉴定出32210个谱系特有基因，将各物种依次设为提取参考基因组，分别生成对应的MAF比对文件、外显子坐标BED文件及参考编码序列核苷酸FASTA文件，作为Genomes2Genes全流程的输入数据集，在多倍体与高分化植物基因组条件下全面检验算法性能。</p>
+
+  <div class="subhead">分析方法与软件</div>
+  <p class="prose">Genomes2Genes依托Progressive Cactus v3.2.1附带的HAL工具集与mafTools、GNU parallel 20260722及Python v3.10.20（依赖Biopython v1.87与pandas v2.3.3）构建，按提取、过滤与转换、组装、分析四大模块组织，包含17个主步骤及8c、8d、14b三个子步骤。主流程运行前配备两个可选脚本校正参考基因模型注释假象：第一脚本合并间隔小于20bp的编码外显子，以及间隔20-29bp且缺少经典剪接位点（GT-AG、GC-AG或AT-AC）的间隙；当合并序列出现移码时，第二脚本以该位点长度占原注释蛋白80%-120%的基因组开放阅读框替换原模型。提取模块调用hal2maf按参考物种导出MAF，用mafExtractor依BED坐标逐一提取单外显子比对块并检测缺失碱基。过滤与转换模块清理非典型基因组跳跃，即同一物种或祖先序列的连续比对块位于不同染色体、不同链、破坏参考共线性或同染色体间距大于50kb的异常区域。组装模块依转录本ID拼接多外显子，按BED坐标精准切除mafExtractor包含末端坐标引入的1bp多余碱基（正链末位、负链首位），剔除参考序列空位列并核对参考编码序列一致性。分析模块按各物种自身阅读框定位起始密码子（ATG）、终止密码子（TAG、TAA、TGA）及移码插入缺失，最后逐碱基审计比对结果。</p>
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/c8c9f7cd28_2.jpg" alt="Genomes2Genes：基于Progressive Cactus全基因组比对的基因级分析流程 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <div class="subhead">主要结果</div>
+  <p class="prose">在21种十字花科与2种外类群的全基因组比对测试中，Genomes2Genes对32210个谱系特有基因成功回收了32193个基因的多物种比对，回收率达99.9%，全部通过逐碱基终审校验，确认每个位点预期碱基完整、无未解释碱基且参考序列与原始编码序列完全一致。在20个主支十字花科物种中，流程将26834个谱系特有基因归类为从头起源基因，构成目前植物界规模最大的从头起源基因目录。其中，2332个基因（占从头起源基因总数的8.7%）同时满足全部三项严格判定条件，被划定为高置信从头起源基因，其建立或延长开放阅读框的使能突变（包括起始密码子形成、提前终止密码子消除及移码恢复）被精确定位于物种系统发育树分支上。其余24502个基因（占91.3%）归为推定从头起源基因，其中21295个基因（占86.9%）在开放阅读框起源谱系之外缺少可比对的共线性同源区，量化揭示了植物基因组高频DNA缺失引发的共线性衰退对跨物种同源追踪的制约。软件工程测试显示，流程支持从任意步骤断点续跑，各步骤按固定顺序输出CSV或TSV汇总表并在末步整合全局主表，在相同输入条件下确保结果完全可重复。流程将各物种与祖先节点的密码子及移码变异统一映射至参考坐标系，除鉴定从头起源基因外，还可直接用于估算基因丢失时间、筛查基因模型注释错误以及在系统发育和选择压力分析前清洗低质量比对区段。</p>
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/c8c9f7cd28_3.jpg" alt="Genomes2Genes：基于Progressive Cactus全基因组比对的基因级分析流程 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <div class="subhead">研究局限</div>
+  <p class="prose">Progressive Cactus高度依赖输入引导树拓扑，当近缘物种系统发育关系存疑时，全基因组比对质量与祖先重建结果会随树形变动产生波动。该算法在重建每个内部节点祖先序列时，仅利用该祖先的2个直接子代序列与少数外类群，未联合全部现生种信息，在双子代位点存在分歧时容易引入祖先状态推断偏差。十字花科测试中86.9%的推定从头起源基因（21295个）因起源分支外共线性丧失而无法确证使能突变，面对基因组更大、多倍化历史更复杂或重复序列比例更高的非模式植物，共线性断裂与非典型基因组跳跃比例将随之上升。此外，流程输出完全基于基因组序列比对与开放阅读框结构预测，未整合转录组表达、核糖体图谱或蛋白质组数据，预测的从头起源基因及使能突变在原植株中的实际转录翻译活性与生物学功能仍待实验验证，且本手稿目前为bioRxiv预印本，尚未经过同行评议。</p>
+  
+
+  <div class="subhead">研究参考</div>
+  <p class="prose">开展新疆沙冬青（<em>Ammopiptanthus nanus</em>）及豆科近缘荒漠常绿灌木比较基因组分析时，可先用Progressive Cactus构建多物种无参考全基因组比对，再接入Genomes2Genes提取单基因现生与祖先编码序列比对。相比传统双向最优比对或单参考映射，该策略完整保留微共线性语境，能够精准测定豆科全基因组复制事件后重复拷贝的假基因化、移码失活及基因丢失发生节点，用于标定群体级泛转录组中共有基因与特有基因获得和丢失速率估算的外类群极化方向。针对沙冬青属抗冻蛋白家族（AnAFP）及ICE-CBF-COR通路关键调控基因，可将该流程用于扫描直系同源位点的起始密码子演化、提前终止密码子消除及插入缺失事件，区分新基因起源、外显子结构重塑与注释假象，同时在Ka/Ks正向选择分析前清洗非典型基因组跳跃与低质量比对块，降低假阳性选择信号。在荒漠濒危植物保护基因组研究中，借助Genomes2Genes的前置基因模型校正脚本与逐碱基移码检测模块，可在评估重测序居群的功能丧失突变与遗传负荷前剔除短假内含子导致的伪移码注释，提升近交衰退与局部适应位点的量化精度。</p>
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://www.biorxiv.org/content/10.64898/2026.11.08.765189v2" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="SANDERS S C, CASOLA C. Genomes2Genes: A Progressive Cactus Gene Analysis Pipeline[EB/OL]. bioRxiv, 2026-12-29. https://doi.org/10.64898/2026.11.08.765189.">引用</button>
+    
+    
+      <a class="btn" href="https://github.com/sierras64/Genomes2Genes-Brassicaceae" target="_blank" rel="noopener">开源代码</a>
+    
+  </div>
+</article>
+
+
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">速览</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">bioRxiv (genomics)</span>
+    <span>2026-12-29</span>
+    <span>DOI:10.64898/2026.12.24.776607</span>
+  </div>
+
+  <h2 class="entry-title-zh">不同肌内脂肪含量猪品种骨骼肌基因共表达调控网络解析</h2>
+  <div class="entry-title-en">Deciphering gene co-expression regulatory networks in skeletal muscle of pig breeds with different intramuscular fat content</div>
+
+  <div class="author-line">
+    <strong>Chu Zhang等</strong> · 山东农业大学
+  </div>
+
+  
+  <div class="lead-line">解析莱芜猪高肌内脂肪共表达模块，鉴定29个关键基因与两条ceRNA调控轴。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/6c96381a4f_1.jpg" alt="不同肌内脂肪含量猪品种骨骼肌基因共表达调控网络解析 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">中国地方品种莱芜猪（<em>Sus scrofa</em>）肌内脂肪含量高于杜洛克猪。研究对两品种各8份骨骼肌样本开展全转录组测序，Q20超96%、Q30超92%，检出6913个差异mRNA、63个差异lncRNA和148个差异miRNA，共同富集于脂质代谢及mTOR/AMPK/胰岛素信号通路。WGCNA划分26个模块，19个与品种显著相关（P&lt;0.05），MEred、MEblue和MEyellow与高脂表型强正相关。研究构建29个关键基因调控子网，并鉴定两条ceRNA调控轴。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">猪</span><span class="tag">全转录组测序</span><span class="tag">加权基因共表达网络分析</span><span class="tag">ceRNA调控网络</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>整合mRNA、lncRNA与miRNA构建多层转录调控网络，定位3个高脂正相关WGCNA模块与29个枢纽基因，识别MSTRG.17683与MSTRG.6533介导的两条ceRNA调控轴。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>荒漠常绿灌木冬夏低温胁迫或迁地与就地对比转录组分析，可借鉴该全转录组差异联合WGCNA与ceRNA子网筛选方法，挖掘非编码RNA介导的抗逆调控模块。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://www.biorxiv.org/content/10.64898/2026.12.24.776607v1" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="ZHANG C, WANG J, LI Y, et al. Deciphering gene co-expression regulatory networks in skeletal muscle of pig breeds with different intramuscular fat content[EB/OL]. bioRxiv, 2026. DOI:10.64898/2026.12.24.776607.">引用</button>
+    
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">bioRxiv</span>
+    <span>2026-12-30</span>
+    <span>DOI:10.64898/2026.12.24.776585</span>
+  </div>
+
+  <h2 class="entry-title-zh">肾移植后外周血DNA甲基化变化：与诱导方案及受者年龄的关联</h2>
+  <div class="entry-title-en">DNA methylation changes in peripheral blood after kidney transplantation: associations with induction regimen and recipient age</div>
+
+  <div class="author-line">
+    <strong>Tian Wang等</strong> · 未在摘要中注明
+  </div>
+
+  
+  <div class="lead-line">肾移植后外周血TMCI升高13.75，细胞校正后稳健且141个DMP失去显著性。</div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/6647a43bb7_1.jpg" alt="肾移植后外周血DNA甲基化变化：与诱导方案及受者年龄的关联 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  
+  <p class="prose">该研究解析人类（<em>Homo sapiens</em>）肾移植后外周血DNA甲基化变化及其与诱导方案、受者年龄的关联。基于三代甲基化时钟构建GMVI、TMCI与PEDI三项指标，整合肾移植、肺移植、转录组与补体刺激队列，在细胞组成校正下开展DMP、DMR、WGCNA、染色质状态、TFBS富集、DMR-RNA-seq交叉验证及SIMULECT响应建模。术后TMCI升高13.75（P=3.95×10^-8），校正后关联稳健（r=0.89）；GMVI稳定，PEDI均值0.0139（73%为正）；141个DMP校正后均无显著性。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">人类（<em>Homo sapiens</em>）</span><span class="tag">DNA甲基化分析</span><span class="tag">WGCNA</span><span class="tag">DMR-RNA-seq交叉验证</span><span class="tag">细胞组成校正</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>构建GMVI、TMCI与PEDI三项指标量化移植后甲基化动态；细胞组成校正后全部141个DMP转为无显著性，TMCI在校正后仍维持r=0.89的稳健关联。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>该文细胞比例校正结合WGCNA及DMR-RNA-seq交叉验证的分析流程，可迁移至荒漠濒危植物迁地与就地保护样本的多组学可塑性评估，降低组织异质性对差异信号检测的干扰。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://www.biorxiv.org/content/10.64898/2026.12.24.776585v1" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="WANG T, WANG J, WANG T, et al. DNA methylation changes in peripheral blood after kidney transplantation: associations with induction regimen and recipient age[EB/OL]. bioRxiv, 2026-12-30. DOI:10.64898/2026.12.24.776585.">引用</button>
+    
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="journal">Molecular Biology and Evolution</span>
+    <span>2026-12-29</span>
+    <span>DOI:10.1093/molbev/msag305</span>
+  </div>
+
+  <h2 class="entry-title-zh">异交琴叶拟南芥与沙生拟南芥全球群体基因组资源库</h2>
+  <div class="entry-title-en">A Global Genomic Resource for Outcrossing <em>Arabidopsis lyrata</em> and <em>Arabidopsis arenosa</em></div>
+
+  <div class="author-line">
+    <strong>Anna Glushkevich等</strong> · 马克斯·普朗克植物育种研究所；根特大学
+  </div>
+
+  
+  <div class="lead-line">整合910份琴叶拟南芥与736份沙生拟南芥基因组，构建开放查询与局部适应分析平台。</div>
+  
+
+  
+
+  
+  <p class="prose">结合拟南芥（<em>Arabidopsis thaliana</em>）功能注释与异交近缘种自然变异，可解析生态适应分子机制。研究整合多源重测序数据，建成arabidopsislyrata.org平台，收录琴叶拟南芥（<em>Arabidopsis lyrata</em>）910份及沙生拟南芥（<em>Arabidopsis arenosa</em>）736份基因组，涵盖不同倍性群体。网站提供参考基因组浏览器、交互式群体结构地理图与高效抽样功能。对琴叶拟南芥纬度梯度执行全基因组关联分析，定位多个纬度关联位点及光周期调控因子变异，支持局部适应解析。</p>
+  
+
+  
+  <div class="tag-row">
+    <span class="tag">琴叶拟南芥</span><span class="tag">沙生拟南芥</span><span class="tag">全基因组重测序</span><span class="tag">群体结构聚类</span><span class="tag">全基因组关联分析</span>
+  </div>
+  
+
+  
+  <div class="meta-note"><strong>亮点：</strong>汇总1646份异交拟南芥属重测序基因组并覆盖多种倍性，集成地理群体结构交互图与子集抽样功能，通过纬度梯度关联分析定位光周期生长调控位点。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>荒漠濒危灌木群体基因组数据整合与共享可借鉴其参考比对、交互式地理聚类及抽样设计，环境梯度关联分析路线适用于极端气候局部适应位点定位。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://doi.org/10.1093/molbev/msag305" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="GLUSHKEVICH A, STEINMANN L, TIKHOMIROV N P, et al. A global genomic resource for outcrossing Arabidopsis lyrata and Arabidopsis arenosa[J]. Molecular Biology and Evolution, 2026. DOI:10.1093/molbev/msag305.">引用</button>
+    
+    
+      <a class="btn" href="https://arabidopsislyrata.org" target="_blank" rel="noopener">开源代码</a>
+    
+  </div>
+</article>
+
+
+
+
+<div class="sec-title">
+  <span class="sec-tag sec-tag-lg">动态</span>
+</div>
+
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (C, ★5)</span>
+    <span>2026-12-29</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">基于语法索引的泛基因组序列比对与映射工具</h2>
+  <div class="entry-title-en">minipan</div>
+
+  
+  <div class="author-line">
+    <strong>Heng Li</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">minipan是基于C语言开发的泛基因组索引与比对工具。该工具采用基于语法的索引算法，针对高度相似的基因组序列进行快速映射与比对，优化了大规模泛基因组数据集的存储与检索效率，适用于多基因组共线性分析及变异检测。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>采用基于语法的索引技术，实现超大规模相似基因组的高效压缩与快速比对，降低了泛基因组分析的内存消耗。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适用于荒漠常绿灌木如新疆沙冬青（<em>Ammopiptanthus nanus</em>）的群体级泛基因组构建，辅助解析基因获得与丢失速率。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/lh3/minipan" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="LI H. minipan: Grammar-based indexing and mapping against similar genomes [CP/OL]. (2026-12-29) [2026-12-30]. https://github.com/lh3/minipan.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Python, ★246)</span>
+    <span>2026-12-30</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">长读段RNA测序数据上游处理与定量分析工具</h2>
+  <div class="entry-title-en">IsoQuant</div>
+
+  
+  <div class="author-line">
+    <strong>Algorithmic Biology Lab</strong>
+  </div>
+  
+
+  
+
+  <p class="prose">IsoQuant是用于长读段RNA测序数据上游处理的通用工具包。该工具支持Nanopore和PacBio测序平台，可进行转录本异构体识别、融合基因检测、多聚腺苷酸化位点定位及转录组定量分析，提升了长读段转录组学数据的解析精度。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>支持Nanopore与PacBio长读段数据，集成异构体识别、融合基因检测及定量功能，提升了复杂转录组结构解析的准确性。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适用于新疆沙冬青（<em>Ammopiptanthus nanus</em>）等濒危植物在迁地保护与就地保护环境下的转录组可塑性评估，精确鉴定抗逆相关基因的剪接异构体。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/ablab/IsoQuant" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="ALGORITHMIC BIOLOGY LAB. IsoQuant: A universal toolkit for upstream processing of long RNA reads [CP/OL]. (2026-12-30) [2026-12-30]. https://github.com/ablab/IsoQuant.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (R, ★8)</span>
+    <span>2026-12-30</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">单组学分析与多组学整合基因表达调控解析工具</h2>
+  <div class="entry-title-en">holoReg</div>
+
+  
+  <div class="author-line">
+    <strong>showteeth</strong>
+  </div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/cc18b8fd19_1.jpg" alt="单组学分析与多组学整合基因表达调控解析工具 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <p class="prose">holoReg是基于R语言开发的单组学分析与多组学整合工具。该工具集成了ATAC-seq、ChIP-seq和RNA-seq数据，通过构建基因调控网络预测直接靶基因与转录因子，并提供Shiny交互式界面，简化了多维度转录调控机制的解析流程。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>整合染色质可及性与转录组数据，构建高精度的转录因子调控网络，提供直观的Shiny交互分析界面。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适用于解析新疆沙冬青（<em>Ammopiptanthus nanus</em>）抗冻蛋白基因家族及ICE-CBF-COR通路的季节性转录调控网络，预测主要转录因子的直接靶基因。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/showteeth/holoReg" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="SHOWTEETH. holoReg: Analyze single-omics data and perform multi-omics integration to reveal gene expression regulation [CP/OL]. (2026-12-30) [2026-12-30]. https://github.com/showteeth/holoReg.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Perl, ★34)</span>
+    <span>2026-12-30</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">基于长读段测序数据的基因组组装与注释流程</h2>
+  <div class="entry-title-en">LRSDAY</div>
+
+  
+  <div class="author-line">
+    <strong>Jia-Xing Yue</strong>
+  </div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/ea478f1efb_1.jpg" alt="基于长读段测序数据的基因组组装与注释流程 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <p class="prose">LRSDAY是专为长读段测序数据设计的基因组分析流程。该工具支持PacBio和Oxford Nanopore平台，集成了从原始数据过滤、基因组组装、结构变异检测到基因组注释的完整分析步骤，实现了高精度的基因组草图绘制与变异表征。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>提供从长读段原始数据到基因组组装与结构变异注释的一站式自动化流程，保障了复杂基因组分析的标准化。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适用于新疆沙冬青（<em>Ammopiptanthus nanus</em>）或天山雪莲（<em>Saussurea involucrata</em>）等荒漠濒危植物的高质量参考基因组组装与结构变异检测。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/yjx1217/LRSDAY" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="YUE J X. LRSDAY: Long-read Sequencing Data Analysis for Yeasts [CP/OL]. (2026-12-30) [2026-12-30]. https://github.com/yjx1217/LRSDAY.">引用</button>
+    
+  </div>
+</article>
+
+<article class="entry">
+  <div class="entry-meta">
+    <span class="sec-tag">开源工具</span>
+    <span class="journal">GitHub (Python, ★10)</span>
+    <span>2026-12-30</span>
+  </div>
+
+  <h2 class="entry-title-zh" style="font-size:16.8px">基于多模态大模型的时空转录组与单细胞生物学评估框架</h2>
+  <div class="entry-title-en">LLM2Bio</div>
+
+  
+  <div class="author-line">
+    <strong>Code2Bioinformatics</strong>
+  </div>
+  
+
+  
+  <figure class="fig-box">
+    <img class="zoomable-img" src="../assets/figs/2026-12-31/2b318dbdbd_1.jpg" alt="基于多模态大模型的时空转录组与单细胞生物学评估框架 关键结果图" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('figure').style.display='none'">
+  </figure>
+  
+
+  <p class="prose">LLM2Bio是用于评估通用多模态大模型在时空转录组学和单细胞生物学中表现的基准测试框架。该框架涵盖细胞类型注释、三维重建等38项具体任务，通过对比传统分析方法，系统评估了多模态模型在处理复杂空间生物学数据时的预测精度与泛化能力。</p>
+
+  
+  <div class="meta-note"><strong>亮点：</strong>构建了包含38项单细胞与空间转录组任务的基准测试集，系统评估并对比了多模态大模型与传统生物信息学方法的性能。</div>
+  
+
+  
+  <div class="meta-note"><strong>参考：</strong>适用于探索大模型在新疆沙冬青（<em>Ammopiptanthus nanus</em>）单细胞转录组细胞类型鉴定中的应用，辅助分析极端低温下抗冻蛋白的细胞特异性表达。</div>
+  
+
+  <div class="action-bar">
+    
+      <a class="btn btn-read" href="https://github.com/Code2Bioinformatics/LLM2Bio" target="_blank" rel="noopener">阅读原文</a>
+    
+    
+      <button class="btn copy-cite-btn" type="button" data-cite="CODE2BIOINFORMATICS. LLM2Bio: Evaluating general-purpose multimodal models on spatiotemporal transcriptomics and single-cell biology [CP/OL]. (2026-12-30) [2026-12-30]. https://github.com/Code2Bioinformatics/LLM2Bio.">引用</button>
+    
+  </div>
+</article>
+
+
+
+
+
+  </main>
+
+  <div id="lightbox" class="lightbox" title="点击关闭">
+    <img id="lightboxImg" src="" alt="原文配图大图">
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
